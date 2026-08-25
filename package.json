@@ -6,6 +6,8 @@
   "scripts": {
     "format": "npx prettier . --write",
     "format:check": "npx prettier . --check",
+    "lint": "npx eslint .",
+    "lint:fix": "npx eslint . --fix",
     "start": "node server.js",
     "test": "jest"
   },
@@ -17,6 +19,9 @@
     "express": "^5.2.1"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.9.1",
+    "globals": "^17.11.0",
     "jest": "^30.4.2",
     "prettier": "3.9.6",
     "supertest": "^7.2.2"
