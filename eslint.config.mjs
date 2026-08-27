@@ -9,8 +9,8 @@ export default defineConfig([
     extends: ['js/recommended'],
     languageOptions: { globals: globals.node },
     rules: {
-      'no-console': 'warn',
-      'prefer-const': 'warn',
+      'no-console': 'off',
+      'prefer-const': 'off',
     },
   },
   { files: ['**/*.js'], languageOptions: { sourceType: 'commonjs' } },
